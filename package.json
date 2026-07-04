@@ -1,0 +1,24 @@
+{
+  "name": "passwords",
+  "version": "1.0.0",
+  "description": "generate cryptographically secure passwords from the terminal.",
+  "main": "password.js",
+  "type": "module",
+  "bin": {
+    "passwords": "./password.js"
+  },
+  "scripts": {
+    "start": "node password.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jordansmalls/passwords.git"
+  },
+  "keywords": [],
+  "author": "Jordan Smalls - jsmalls.net",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/jordansmalls/passwords/issues"
+  },
+  "homepage": "https://github.com/jordansmalls/passwords#readme"
+}
